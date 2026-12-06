@@ -40,7 +40,7 @@
 - 9분 전시판을 '전차전 → 고지 탈환 → 윤태석 합류 → 편지'로 다시 짜 itch.io 공개
 - 자동 테스트 462개 · 봇 완주 9분 57초 <sub>(사람 관찰 테스트는 아직)</sub>
 
-📄 [기획서 10쪽](https://alslxhrl7-web.github.io/portfolio/gdd.pdf) · [관찰 테스트 기록지](https://alslxhrl7-web.github.io/portfolio/playtest.pdf) · ▶ [60초 영상](https://alslxhrl7-web.github.io/portfolio/video/fiverivers_60s.mp4) · [에셋 정리 과정](https://github.com/alslxhrl7-web/blender-ai-game-assets-guide)
+🕹️ [itch.io 시연판](https://na-min-jea.itch.io/five-rivers-dabudong) · 📄 [기획서 10쪽](https://alslxhrl7-web.github.io/portfolio/gdd.pdf) · [관찰 테스트 기록지](https://alslxhrl7-web.github.io/portfolio/playtest.pdf) · ▶ [60초 영상](https://alslxhrl7-web.github.io/portfolio/video/fiverivers_60s.mp4) · [에셋 정리 과정](https://github.com/alslxhrl7-web/blender-ai-game-assets-guide)
 </td>
 <td width="50%" valign="top">
 <a href="https://alslxhrl7-web.github.io/portfolio/video/ironink_45s.mp4"><img src="https://alslxhrl7-web.github.io/portfolio/img/palace.jpg" alt="철과 묵 근정전" width="100%"></a>
@@ -63,10 +63,10 @@
 
 <table>
 <tr>
-<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/red-cliffs-deduction"><img src="https://img.itch.zone/aW1nLzMwNjkzOTUyLnBuZw==/508x254%23b/127wa%2B.png" alt="적벽추리" width="100%"></a><br><b>적벽추리</b><br><sub>1인칭 추리 · 사흘 동안 조사 12회 제한</sub><br><a href="https://github.com/alslxhrl7-web/RedCliffsDeduction">저장소</a></td>
-<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/fortress-hand-1636"><img src="https://img.itch.zone/aW1nLzMwMjY5NDIwLnBuZw==/508x254%23b/pDvu5R.png" alt="산성의 패" width="100%"></a><br><b>산성의 패: 병자호란</b><br><sub>2D 카드 배틀 · 카드 48장 · 완성</sub></td>
-<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/2d-tower-dfnse"><img src="https://img.itch.zone/aW1nLzMwMDY4NTU3LnBuZw==/508x254%23b/jcgjt7.png" alt="오염된숲" width="100%"></a><br><b>오염된숲</b><br><sub>타워 디펜스 · 25웨이브 · 첫 게임</sub></td>
-<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/nyangpunch"><img src="https://img.itch.zone/aW1nLzMyMDk0NTQxLnBuZw==/original/T5%2BWpR.png" alt="냥펀치 대작전" width="100%"></a><br><b>냥펀치 대작전</b><br><sub>머지 × 턴제 퍼즐 · WebGL 6MB</sub><br><a href="https://github.com/alslxhrl7-web/nyangpunch">저장소</a></td>
+<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/red-cliffs-deduction"><img src="https://img.itch.zone/aW1nLzMwNjkzOTUyLnBuZw==/315x250%23c/FSm7%2B5.png" alt="적벽추리" width="100%"></a><br><b>적벽추리</b><br><sub>1인칭 추리 · 사흘 동안 조사 12회 제한</sub><br><a href="https://github.com/alslxhrl7-web/RedCliffsDeduction">저장소</a></td>
+<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/fortress-hand-1636"><img src="https://img.itch.zone/aW1nLzMwMjY5NDIwLnBuZw==/315x250%23c/8%2BQRc7.png" alt="산성의 패" width="100%"></a><br><b>산성의 패: 병자호란</b><br><sub>2D 카드 배틀 · 카드 48장 · 완성</sub></td>
+<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/2d-tower-dfnse"><img src="https://img.itch.zone/aW1nLzMwMDY4NTU3LnBuZw==/315x250%23c/8S0%2BVi.png" alt="오염된숲" width="100%"></a><br><b>오염된숲</b><br><sub>타워 디펜스 · 25웨이브 · 첫 게임</sub></td>
+<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/nyangpunch"><img src="https://img.itch.zone/aW1nLzMyMDk0NTQxLnBuZw==/315x250%23c/43K%2BZQ.png" alt="냥펀치 대작전" width="100%"></a><br><b>냥펀치 대작전</b><br><sub>머지 × 턴제 퍼즐 · WebGL 6MB</sub><br><a href="https://github.com/alslxhrl7-web/nyangpunch">저장소</a></td>
 </tr>
 </table>
 
@@ -86,7 +86,7 @@
 <details>
 <summary><b>📜 그 밖의 작업</b></summary>
 
-- **[Dice Heist](https://github.com/alslxhrl7-web/dice-heist)** — 주사위 포커 베팅. 같은 판정 코드로 PC 싱글과 6인 브라우저 멀티(ASP.NET Core · SignalR) 운영. 이후 제작 중단
+- **[Dice Heist](https://github.com/alslxhrl7-web/dice-heist)** — 주사위 포커 베팅. 같은 판정 코드로 PC 싱글과 6인 브라우저 멀티(ASP.NET Core · SignalR) 운영. 이후 제작 중단 · [itch.io](https://na-min-jea.itch.io/dice-heist)
 - **[ShadowProtocol](https://github.com/alslxhrl7-web/shadowprotocol)** — 플레이어 습관을 기억하는 경비 AI와 3인칭 잠입 액션(Unity HDRP), 진행 중
 - **[KoPrompt](https://github.com/alslxhrl7-web/KoPrompt)** — 한국어 그림 설명을 이미지 생성 프롬프트로 바꾸는 오프라인 Windows 프로그램(llama.cpp)
 - **Dice Chain** — 4×4 보드 연쇄 폭발 로그라이크. 재미없다고 판단될 때마다 규칙을 3번 갈아엎음
