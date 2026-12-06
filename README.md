@@ -1,138 +1,116 @@
-<!-- GitHub Profile README for alslxhrl7-web -->
+<!-- GitHub Profile README for alslxhrl7-web · 2026-12-06: 포트폴리오 사이트(alslxhrl7-web.github.io/portfolio)와 같은 그림·숫자로 맞춤 -->
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:9BC5FF,100:B8E3C6&height=200&section=header&text=Minjae%20Na&fontSize=50&fontColor=1F2937&fontAlignY=36&desc=Game%20Designer%20who%20builds%20with%20AI&descAlignY=58&descSize=18&animation=fadeIn)
+<a href="https://alslxhrl7-web.github.io/portfolio/"><img src="https://alslxhrl7-web.github.io/portfolio/img/banner.jpg" alt="역사를 플레이로 옮기는 게임 기획자 나민재" width="100%"></a>
 
 <div align="center">
 
-### 기획서에서 멈추지 않고, 플레이할 수 있는 결과물까지 만드는 게임 기획자 나민재입니다.
+### 역사 속 한 장면을, 직접 손으로 겪는 게임으로 만듭니다.
 
-공공경영을 전공하며 복잡한 문제를 구조로 나누고 실행 계획으로 바꾸는 법을 배웠습니다.<br>
-지금은 그 방식으로 **게임 시스템을 설계하고, AI 도구로 직접 구현·검증**합니다.
+6·25 다부동 · 조선 스팀펑크 · 적벽대전 · 병자호란 — 2026년 9월부터 석 달 동안 게임 · 공모전 **11건**<br>
+게임 기획 (시스템 · 콘텐츠) 지원 · 기획과 규칙 결정 · 검수는 제가, 구현은 AI(Claude · Codex)와 함께
 
-[![itch.io](https://img.shields.io/badge/itch.io-na--min--jea-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://na-min-jea.itch.io/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-PDF%20%26%20Video-2783DE?style=flat-square&logo=github&logoColor=white)](https://github.com/alslxhrl7-web/portfolio)
-[![Gmail](https://img.shields.io/badge/Gmail-alslxhrl7-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alslxhrl7@gmail.com)
+[![Portfolio](https://img.shields.io/badge/포트폴리오_사이트-B3261E?style=for-the-badge&logo=githubpages&logoColor=white)](https://alslxhrl7-web.github.io/portfolio/)
+[![GDD](https://img.shields.io/badge/기획서_10쪽-1B1D22?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://alslxhrl7-web.github.io/portfolio/gdd.pdf)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://na-min-jea.itch.io/)
+[![Mail](https://img.shields.io/badge/메일-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alslxhrl7@gmail.com)
 
 </div>
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>🎖️ 팀장 · 기획</b><br><sub>4인 팀 6·25 FPS 「다섯 개의 강」<br>AI 게임 공모전 출품 · itch.io 공개</sub></td>
+<td width="33%" valign="top"><b>🔄 해 보고, 아니면 바꾼다</b><br><sub>재미없으면 규칙 3번 갈아엎기<br>하루 만에 장르 전환 · 공모전 첫 안 버리고 다시 제작</sub></td>
+<td width="33%" valign="top"><b>🛠️ 숫자로 설계하고 확인한다</b><br><sub>AI 승률 70% · 60% 목표를 4,000판 시뮬로 확인<br>조사 12회 · 턴당 1장 같은 제약 설계</sub></td>
+</tr>
+</table>
 
-## 🎮 Projects
+## 🎖️ 대표작
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://alslxhrl7-web.github.io/portfolio/gdd.pdf"><img src="https://alslxhrl7-web.github.io/portfolio/img/02_tank.jpg" alt="다섯 개의 강 전차전" width="100%"></a>
 
-### 🎖️ [다섯 개의 강 — AI 에셋 게임용 정리](https://github.com/alslxhrl7-web/blender-ai-game-assets-guide)
-**3D 아트 파이프라인** · VARCO 3D · Blender · Unity
+### 다섯 개의 강
+**6·25 다부동 1인칭 서사 슈터** · 팀장 · 4인 · Unity
 
-6.25전쟁 1인칭 FPS 기획의 리소스 3종을 VARCO 3D로 생성하고 Blender로 게임 규격에 맞춘 과정.
-삼각형 수 최대 91.9% 감소, Unity에서 Rotation 0 / Scale 1, Idle·Walk 반복 클립까지 정리했습니다.
+조명탄이 뜨면 숨고 꺼지면 움직이는 1950년 다부동의 밤. 정면이 안 통하는 T-34를 측면에서 바주카로 멈추고, 킬 스코어 대신 **전사자의 이름과 편지**로 끝납니다.
 
+- 같은 곳에서 2번 지면 쉬워지는 난이도 보정 설계
+- 9분 전시판을 '전차전 → 고지 탈환 → 윤태석 합류 → 편지'로 다시 짜 itch.io 공개
+- 자동 테스트 462개 · 봇 완주 9분 57초 <sub>(사람 관찰 테스트는 아직)</sub>
+
+📄 [기획서 10쪽](https://alslxhrl7-web.github.io/portfolio/gdd.pdf) · [관찰 테스트 기록지](https://alslxhrl7-web.github.io/portfolio/playtest.pdf) · ▶ [60초 영상](https://alslxhrl7-web.github.io/portfolio/video/fiverivers_60s.mp4) · [에셋 정리 과정](https://github.com/alslxhrl7-web/blender-ai-game-assets-guide)
 </td>
 <td width="50%" valign="top">
+<a href="https://alslxhrl7-web.github.io/portfolio/video/ironink_45s.mp4"><img src="https://alslxhrl7-web.github.io/portfolio/img/palace.jpg" alt="철과 묵 근정전" width="100%"></a>
 
-### 🐱 [냥펀치](https://github.com/alslxhrl7-web/nyangpunch)
-**방치형 머지 + 턴제 퍼즐** · Unity 6 · C#
+### 철과 묵 — 스팀어택
+**조선 스팀펑크 3인칭 액션** · 팀 4인 · Unity
 
-상자를 합쳐 은신처를 키우고, 7×7 거실에서 한 칸씩 생각하며 적을 밀어내는 고양이 게임.
-은신처(방치·머지)와 거실 방어(퍼즐)가 서로 보상을 주고받는 두 축 구조로 설계했습니다.
+1887년 경복궁에 처음 켜진 전등이 북방 수신 '현무'를 깨운 세계.
 
-▶ [브라우저에서 바로 플레이 (itch.io)](https://na-min-jea.itch.io/nyangpunch)
+- 5분 시연에 맞춰 인벤토리를 빼고 '근정전 → 광화문 → 육조거리 → 보스방'(약 117m) 동선 확정
+- 붓털 64가닥 체력바 · 증기 실린더 HUD · 먹물 화면 전환 기획 · 검수
+- 경복궁 3D 환경, 사운드 후보 254종 중 62종 채택
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎲 [다이스 하이스트](https://github.com/alslxhrl7-web/dice-heist)
-**주사위 포커 베팅 게임** · Unity 6 · ASP.NET Core · SignalR
-
-동물 캐릭터들이 주사위 5개로 포커 족보를 겨루는 게임.
-테이블 등급별 AI 승률을 목표치(브론즈 약 70%, 실버 약 60%)에 맞춰 조정하고 테스트로 지키며, 같은 규칙 코드로 PC 싱글과 브라우저 멀티를 함께 운영합니다.
-
-</td>
-<td width="50%" valign="top">
-
-### 🗣️ [KoPrompt](https://github.com/alslxhrl7-web/KoPrompt)
-**오프라인 AI 도구** · C# · llama.cpp
-
-은어·비속어가 섞인 한국어 그림 설명을 Stable Diffusion·NovelAI 태그나 Midjourney·Flux용 영어 프롬프트로 바꾸는 Windows 프로그램.
-인터넷 없이 로컬 AI로 동작합니다. (MIT)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📁 [Portfolio](https://github.com/alslxhrl7-web/portfolio)
-**게임 기획 포트폴리오** · PDF · 플레이 영상
-
-게임 기획 포트폴리오 PDF와 플레이 영상을 한곳에 모았습니다.
-
-</td>
-<td width="50%" valign="top">
-
-### 🕶️ [Shadow Protocol](https://github.com/alslxhrl7-web/ShadowProtocol)
-**3인칭 잠입 액션 데모** · Unity 6 · HDRP
-
-밤 창고에 침투해 서버실 데이터 코어를 확보하고 탈출하는 잠입 게임.
-경비 AI가 플레이어가 자주 쓰는 길·엄폐물을 기억했다가 다시 도전할 때 감시를 옮기는 **적응형 경비**가 핵심이며, 항상 3개 이상의 경로가 열리도록 설계했습니다.
-
+▶ [45초 영상](https://alslxhrl7-web.github.io/portfolio/video/ironink_45s.mp4) · [Windows 빌드](https://drive.google.com/file/d/1YmJB9vUofq5PzQrQZmTTIjlG6tur6QCu/view?usp=sharing) · [팀 저장소](https://github.com/alslxhrl7-web/Project-SteamAttack)
 </td>
 </tr>
 </table>
 
+## 🕹️ 바로 플레이
+
+<table>
+<tr>
+<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/red-cliffs-deduction"><img src="https://img.itch.zone/aW1nLzMwNjkzOTUyLnBuZw==/508x254%23b/127wa%2B.png" alt="적벽추리" width="100%"></a><br><b>적벽추리</b><br><sub>1인칭 추리 · 사흘 동안 조사 12회 제한</sub><br><a href="https://github.com/alslxhrl7-web/RedCliffsDeduction">저장소</a></td>
+<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/fortress-hand-1636"><img src="https://img.itch.zone/aW1nLzMwMjY5NDIwLnBuZw==/508x254%23b/pDvu5R.png" alt="산성의 패" width="100%"></a><br><b>산성의 패: 병자호란</b><br><sub>2D 카드 배틀 · 카드 48장 · 완성</sub></td>
+<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/2d-tower-dfnse"><img src="https://img.itch.zone/aW1nLzMwMDY4NTU3LnBuZw==/508x254%23b/jcgjt7.png" alt="오염된숲" width="100%"></a><br><b>오염된숲</b><br><sub>타워 디펜스 · 25웨이브 · 첫 게임</sub></td>
+<td width="25%" valign="top" align="center"><a href="https://na-min-jea.itch.io/nyangpunch"><img src="https://img.itch.zone/aW1nLzMyMDk0NTQxLnBuZw==/original/T5%2BWpR.png" alt="냥펀치 대작전" width="100%"></a><br><b>냥펀치 대작전</b><br><sub>머지 × 턴제 퍼즐 · WebGL 6MB</sub><br><a href="https://github.com/alslxhrl7-web/nyangpunch">저장소</a></td>
+</tr>
+</table>
+
+## 📐 시스템 기획 근거
+
+숫자가 어떤 규칙에서 나왔고, 무엇으로 확인했는지.
+
+| 게임 | 규칙 · 숫자 | 의도 | 확인 방법 |
+|---|---|---|---|
+| [Dice Heist](https://github.com/alslxhrl7-web/dice-heist) | AI 난이도를 재굴림 · 배짱 · 오독 비율로 나눔 → 승률 브론즈 약 70% · 실버 약 60% | 등급이 오를수록 상대가 강해지게 | 200명 × 4,000판 시뮬레이션 |
+| Dice Heist | 주사위 5개 족보 8종 판정 | 판정 오류가 없게 | 7,776가지(6⁵) 전수 검사 |
+| 다섯 개의 강 | 같은 곳에서 2번 지면 적 명중률 · 피해를 낮춤 | 처음 하는 사람도 끝까지 가게 | 테스트 462개, 봇 완주 |
+| 적벽추리 | 사흘 동안 조사 12회(이동 · 다시 보기는 무료), 엔딩은 제출한 근거로만 | 정답을 떠먹이지 않게 | 자동 Play 검사 59~63항목 |
+| 산성의 패 | 턴마다 카드 1장, 체력 30, 동시에 0이면 초과 피해량으로 승패 | 한 장의 선택에 무게를 | 전투 QA 10항목 |
+| 오염된숲 | 25웨이브, 5웨이브마다 보스, 골드 30% 이월, 강화 최대 2.5배 | 보스를 규칙을 바꾸는 이벤트로 | 직접 플레이 · 조정 기록 |
+
 <details>
 <summary><b>📜 그 밖의 작업</b></summary>
 
-- **적벽전야 (赤壁前夜)** — 적벽대전 출진 전날, 사라진 함선 배치도와 독살된 장수를 쫓는 15~20분 분량의 추리 비주얼노벨 기획 (용의자 1명 · 단서 3개 · 엔딩 3개)
-- **[ColorRun-Nmj](https://github.com/alslxhrl7-web/ColorRun-Nmj)**, **[CSharpPracticegame](https://github.com/alslxhrl7-web/CSharpPracticegame)** — Unity·C# 연습 프로젝트
+- **[Dice Heist](https://github.com/alslxhrl7-web/dice-heist)** — 주사위 포커 베팅. 같은 판정 코드로 PC 싱글과 6인 브라우저 멀티(ASP.NET Core · SignalR) 운영. 이후 제작 중단
+- **[ShadowProtocol](https://github.com/alslxhrl7-web/shadowprotocol)** — 플레이어 습관을 기억하는 경비 AI와 3인칭 잠입 액션(Unity HDRP), 진행 중
+- **[KoPrompt](https://github.com/alslxhrl7-web/KoPrompt)** — 한국어 그림 설명을 이미지 생성 프롬프트로 바꾸는 오프라인 Windows 프로그램(llama.cpp)
+- **Dice Chain** — 4×4 보드 연쇄 폭발 로그라이크. 재미없다고 판단될 때마다 규칙을 3번 갈아엎음
+- **조달 2050** — 조달청 AI 게임 공모전 제출작. 첫 안을 버리고 다시 만듦
+- **공성계** — 삼국지 블러핑 심리전으로 기획했으나 해 보니 재미가 없어 중단
 
 </details>
 
----
-
-## 🧭 How I Work
+## 🧭 일하는 방식
 
 ```text
-1. 구조로 나누기   — 재미의 핵심 루프를 먼저 정하고, 시스템을 쪼개 기획서로 만든다
-2. 직접 만들기     — AI 코딩 도구와 생성형 AI로 플레이 가능한 프로토타입을 빠르게 만든다
-3. 숫자로 확인하기 — 승률·밸런스·폴리곤 수처럼 확인할 수 있는 값으로 결과를 검증한다
-4. 기록하기       — 결정한 이유와 실패한 시도를 GitHub와 문서에 남긴다
+1. 결정 · 검수는 직접   — 기획 · 규칙 결정, 레퍼런스, 직접 듣고 플레이해 검수, 채택 · 중단 결정
+2. 구현은 AI와 함께     — Claude(시스템 · UI · Blender 자동화) · Codex(정밀 수정 · 회귀 검사)
+3. 숫자로 확인          — 승률 · 시뮬레이션 · 테스트, 그리고 마지막엔 실행 화면을 직접 조작해 확인
+4. 남겨 두기            — 결정한 이유와 실패한 시도를 문서와 GitHub에 기록
 ```
 
-## 🛠️ Tools
-
-**Game** &nbsp;
+**Tools** &nbsp;
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-**Art & 3D** &nbsp;
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![VARCO 3D](https://img.shields.io/badge/VARCO_3D-5E5CE6?style=flat-square)
-
-**AI** &nbsp;
+![VARCO 3D](https://img.shields.io/badge/VARCO_3D_·_Sound-5E5CE6?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-333333?style=flat-square)
-![Image Generation](https://img.shields.io/badge/Image_Generation-46A171?style=flat-square)
-
-**Docs & Collab** &nbsp;
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🎯 Now
-
-- 🏫 2026 대전 KNDA 게임 개발 과정
-- 🐱 냥펀치 업데이트와 itch.io 개발 일지
-
----
-
-<div align="center">
-
-### 꾸준히 만들고, 확인하고, 기록하며 성장하겠습니다. 🌱
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:B8E3C6,100:9BC5FF&height=110&section=footer)
-
-</div>
+<sub>🏫 2026 대전 KNDA 게임 개발 과정 · 동양대학교 공공경영전공 (2021–2023) · 문화재 발굴보존학과 (2015–2016)</sub>
