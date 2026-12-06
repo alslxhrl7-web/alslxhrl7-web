@@ -40,7 +40,7 @@
 - 9분 전시판을 '전차전 → 고지 탈환 → 윤태석 합류 → 편지'로 다시 짜 itch.io 공개
 - 자동 테스트 462개 · 봇 완주 9분 57초 <sub>(사람 관찰 테스트는 아직)</sub>
 
-🕹️ [itch.io 시연판](https://na-min-jea.itch.io/five-rivers-dabudong) · 📄 [기획서 10쪽](https://alslxhrl7-web.github.io/portfolio/gdd.pdf) · [관찰 테스트 기록지](https://alslxhrl7-web.github.io/portfolio/playtest.pdf) · ▶ [60초 영상](https://alslxhrl7-web.github.io/portfolio/video/fiverivers_60s.mp4) · [에셋 정리 과정](https://github.com/alslxhrl7-web/blender-ai-game-assets-guide)
+🕹️ [itch.io 시연판](https://na-min-jea.itch.io/five-rivers-dabudong) · 📄 [기획서 10쪽](https://alslxhrl7-web.github.io/portfolio/gdd.pdf) · [관찰 테스트 기록지](https://alslxhrl7-web.github.io/portfolio/playtest.pdf) · ▶ [60초 영상](https://alslxhrl7-web.github.io/portfolio/video/fiverivers_60s.mp4) · [팀 저장소](https://github.com/jinsu-lee-code/fiveriver) · [에셋 정리 과정](https://github.com/alslxhrl7-web/blender-ai-game-assets-guide)
 </td>
 <td width="50%" valign="top">
 <a href="https://alslxhrl7-web.github.io/portfolio/video/ironink_45s.mp4"><img src="https://alslxhrl7-web.github.io/portfolio/img/palace.jpg" alt="철과 묵 근정전" width="100%"></a>
@@ -54,7 +54,7 @@
 - 붓털 64가닥 체력바 · 증기 실린더 HUD · 먹물 화면 전환 기획 · 검수
 - 경복궁 3D 환경, 사운드 후보 254종 중 62종 채택
 
-▶ [45초 영상](https://alslxhrl7-web.github.io/portfolio/video/ironink_45s.mp4) · [Windows 빌드](https://drive.google.com/file/d/1YmJB9vUofq5PzQrQZmTTIjlG6tur6QCu/view?usp=sharing) · [팀 저장소](https://github.com/alslxhrl7-web/Project-SteamAttack)
+▶ [45초 영상](https://alslxhrl7-web.github.io/portfolio/video/ironink_45s.mp4) · [Windows 빌드](https://drive.google.com/file/d/1YmJB9vUofq5PzQrQZmTTIjlG6tur6QCu/view?usp=sharing) · [팀 저장소](https://github.com/Shaun1667/Project-SteamAttack)
 </td>
 </tr>
 </table>
